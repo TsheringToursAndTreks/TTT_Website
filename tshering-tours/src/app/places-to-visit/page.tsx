@@ -1,16 +1,17 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import FadeUp from "@/components/FadeUp";
 import PageHero from "@/components/PageHero";
 import PrayerFlags from "@/components/PrayerFlags";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Places to Visit | TTT Tshering Tours and Treks",
   description:
     "Discover the best destinations across Bhutan: Thimphu, Paro, Punakha, Bumthang, Trongsa, and the remote eastern frontier.",
-};
+  path: "/places-to-visit",
+});
 
 const regions = [
   {

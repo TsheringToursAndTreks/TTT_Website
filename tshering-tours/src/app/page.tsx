@@ -5,6 +5,16 @@ import TestimonialCard from "@/components/TestimonialCard";
 import StatsBar from "@/components/StatsBar";
 import PrayerFlags from "@/components/PrayerFlags";
 import FadeUp from "@/components/FadeUp";
+import { pageMetadata } from "@/lib/metadata";
+
+export const metadata = pageMetadata({
+  title: "Tshering Tours and Treks",
+  description:
+    "Discover authentic Bhutan with TTT Tshering Tours and Treks. Licensed Bhutanese tour operator offering cultural tours, trekking, and immersive Himalayan experiences.",
+  socialDescription:
+    "Authentic Bhutan journeys crafted in Thimphu since 2005: cultural tours, Himalayan treks, nature and cycling tours.",
+  path: "/",
+});
 
 function SectionHeader({
   number,

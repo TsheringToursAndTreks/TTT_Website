@@ -1,16 +1,17 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import FadeUp from "@/components/FadeUp";
 import PageHero from "@/components/PageHero";
 import PrayerFlags from "@/components/PrayerFlags";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "About Bhutan | TTT Tshering Tours and Treks",
   description:
     "Learn about the Kingdom of Bhutan: its Gross National Happiness philosophy, Buddhist culture, pristine nature, people, food, and traditions.",
-};
+  path: "/about-bhutan",
+});
 
 const sections = [
   {

@@ -1,14 +1,15 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { BadgeCheck, Plane, Banknote, Lightbulb } from "lucide-react";
 import FadeUp from "@/components/FadeUp";
 import PageHero from "@/components/PageHero";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Travel Information | TTT Tshering Tours and Treks",
   description:
     "Everything you need to know before visiting Bhutan: visa requirements, flights, entry process, sustainable development fee, packing tips, and more.",
-};
+  path: "/travel-information",
+});
 
 const festivals2025 = [
   { name: "Punakha Drubchen & Tshechu", date: "Feb–Mar", location: "Punakha" },
@@ -217,7 +218,7 @@ export default function TravelInformationPage() {
                   <p className="text-brand-orange font-sans text-xs font-bold">
                     {f.date}
                   </p>
-                  <p className="text-gray-400 font-sans text-xs mt-0.5">
+                  <p className="text-gray-500 font-sans text-xs mt-0.5">
                     {f.location}
                   </p>
                 </div>

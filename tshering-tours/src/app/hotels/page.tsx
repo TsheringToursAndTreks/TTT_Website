@@ -1,15 +1,16 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import FadeUp from "@/components/FadeUp";
 import PageHero from "@/components/PageHero";
 import PrayerFlags from "@/components/PrayerFlags";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Hotels & Accommodation | TTT Tshering Tours and Treks",
   description:
     "Discover Bhutan's finest hotels, resorts, and farm-stays, from luxury Amankora and Taj Tashi to authentic village homestays arranged by TTT Tshering Tours.",
-};
+  path: "/hotels",
+});
 
 const luxuryHotels = [
   {

@@ -66,7 +66,7 @@ export default function Footer() {
             <p className="font-tibetan text-brand-yellow/70 text-lg">
               བཀྲ་ཤིས་བདེ་ལེགས།
             </p>
-            <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-gray-500 mt-1">
+            <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-gray-400 mt-1">
               Tashi Delek · good fortune to you
             </p>
           </div>
@@ -92,7 +92,7 @@ export default function Footer() {
                     href={item.href}
                     className="text-gray-400 hover:text-white text-sm transition-colors flex items-center gap-3 group font-sans"
                   >
-                    <span className="text-brand-orange text-[8px] group-hover:text-brand-yellow transition-colors">
+                    <span className="text-brand-yellow text-[8px]">
                       ✦
                     </span>
                     {item.label}
@@ -109,7 +109,7 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3.5 text-sm text-gray-400 font-sans">
               <li className="flex items-start gap-3">
-                <Phone size={14} className="text-brand-orange mt-0.5 shrink-0" />
+                <Phone size={14} className="text-brand-yellow mt-0.5 shrink-0" />
                 <div>
                   <a
                     href="tel:+97517115200"
@@ -122,7 +122,7 @@ export default function Footer() {
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Mail size={14} className="text-brand-orange mt-0.5 shrink-0" />
+                <Mail size={14} className="text-brand-yellow mt-0.5 shrink-0" />
                 <div>
                   <a
                     href="mailto:ttt.wangdi@gmail.com"
@@ -139,7 +139,7 @@ export default function Footer() {
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <MapPin size={14} className="text-brand-orange mt-0.5 shrink-0" />
+                <MapPin size={14} className="text-brand-yellow mt-0.5 shrink-0" />
                 <span>
                   SD Building Above Nima High School,
                   <br />
@@ -162,7 +162,7 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-gray-500 font-mono text-[10px] uppercase tracking-[0.15em]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-gray-400 font-mono text-[10px] uppercase tracking-[0.15em]">
           <p>© 2026 TTT Tshering Tours and Treks</p>
           <p>Developed by Pema Losel Maurer</p>
         </div>

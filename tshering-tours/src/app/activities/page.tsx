@@ -1,20 +1,31 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import FadeUp from "@/components/FadeUp";
 import PageHero from "@/components/PageHero";
 import PrayerFlags from "@/components/PrayerFlags";
+import { TOURS, type TourSlug } from "@/lib/enquiry";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Activities | TTT Tshering Tours and Treks",
   description:
     "Explore Bhutan through cultural tours, trekking expeditions, nature tours, and cycling journeys with TTT Tshering Tours & Treks.",
-};
+  path: "/activities",
+});
 
-const activities = [
+const activities: {
+  slug: TourSlug;
+  duration: string;
+  image: string;
+  alt: string;
+  caption: string;
+  description: string;
+  highlights: string[];
+  season: string;
+}[] = [
   {
-    title: "Cultural Tours",
+    slug: "cultural",
     duration: "7 nights – 1 month",
     image: "/img/tshechu-dance.jpg",
     alt: "Masked dancers performing at a tshechu festival in Bhutan",
@@ -31,7 +42,7 @@ const activities = [
     season: "All year round",
   },
   {
-    title: "Trekking",
+    slug: "trekking",
     duration: "2 – 25 days",
     image: "/img/suspension-bridge.jpg",
     alt: "A trekker crossing a prayer-flag-draped suspension bridge in Bhutan",
@@ -48,7 +59,7 @@ const activities = [
     season: "March–May, September–November",
   },
   {
-    title: "Nature Tours",
+    slug: "nature",
     duration: "5 – 14 days",
     image: "/img/green-ridges.jpg",
     alt: "Forested green mountains under white clouds in Bhutan",
@@ -65,7 +76,7 @@ const activities = [
     season: "April–June for flowers; October–November for birds",
   },
   {
-    title: "Cycling Tours",
+    slug: "cycling",
     duration: "10 – 15 days",
     image: "/img/mountain-road.jpg",
     alt: "A winding mountain road through green hills strung with prayer flags",
@@ -136,7 +147,7 @@ export default function ActivitiesPage() {
                       {String(i + 1).padStart(2, "0")} / {act.duration}
                     </p>
                     <h2 className="font-display text-3xl md:text-4xl font-semibold tracking-tight text-brand-dark mb-5">
-                      {act.title}
+                      {TOURS[act.slug]}
                     </h2>
                     <p className="text-gray-600 font-sans leading-relaxed mb-7">
                       {act.description}
@@ -154,7 +165,7 @@ export default function ActivitiesPage() {
                     </ul>
                     <div className="flex flex-wrap items-center gap-6">
                       <Link
-                        href="/contact"
+                        href={`/contact?tour=${act.slug}`}
                         className="inline-flex items-center gap-2.5 bg-brand-maroon text-white px-7 py-3.5 font-sans font-semibold text-sm tracking-wide hover:bg-brand-dark transition-colors"
                       >
                         Enquire about this activity

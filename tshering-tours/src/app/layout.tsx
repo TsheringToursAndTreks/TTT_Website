@@ -3,15 +3,12 @@ import {
   Fraunces,
   Work_Sans,
   IBM_Plex_Mono,
-  Noto_Serif_Tibetan,
 } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SITE_URL, SITE_NAME, SOCIAL } from "@/lib/site";
-
-const OG_IMAGE =
-  "/img/tigers-nest.jpg";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -19,7 +16,7 @@ const jsonLd = {
   name: SITE_NAME,
   url: SITE_URL,
   logo: `${SITE_URL}/ttt_logo.jpeg`,
-  image: OG_IMAGE,
+  image: `${SITE_URL}/img/tigers-nest.jpg`,
   description:
     "Licensed Bhutanese tour operator in Thimphu offering cultural tours, trekking, nature tours, and cycling journeys across Bhutan since 2005.",
   telephone: "+975-17115200",
@@ -58,9 +55,13 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const notoTibetan = Noto_Serif_Tibetan({
+/* Noto Serif Tibetan (OFL) cut down to the characters this site uses: 88 KB
+   instead of 750 KB. Adding Dzongkha text with new characters means
+   regenerating the file, see src/app/fonts/README.md. */
+const notoTibetan = localFont({
+  src: "./fonts/noto-serif-tibetan-subset.woff2",
   variable: "--font-noto-tibetan",
-  subsets: ["tibetan"],
+  weight: "400 700",
   display: "swap",
 });
 
@@ -71,21 +72,6 @@ export const metadata: Metadata = {
     "Discover authentic Bhutan with TTT Tshering Tours and Treks. Licensed Bhutanese tour operator offering cultural tours, trekking, and immersive Himalayan experiences.",
   keywords:
     "Bhutan tours, trekking Bhutan, Bhutan travel, Tiger's Nest, cultural tour Bhutan, Himalayan adventure",
-  openGraph: {
-    type: "website",
-    siteName: SITE_NAME,
-    title: "Tshering Tours and Treks",
-    description:
-      "Authentic Bhutan journeys crafted in Thimphu since 2005: cultural tours, Himalayan treks, nature and cycling tours.",
-    images: [{ url: OG_IMAGE, width: 1600, height: 1067, alt: "Paro Taktsang, the Tiger's Nest monastery, Bhutan" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Tshering Tours and Treks",
-    description:
-      "Authentic Bhutan journeys crafted in Thimphu since 2005: cultural tours, Himalayan treks, nature and cycling tours.",
-    images: [OG_IMAGE],
-  },
 };
 
 export default function RootLayout({

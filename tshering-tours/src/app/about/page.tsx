@@ -1,16 +1,17 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import FadeUp from "@/components/FadeUp";
 import PageHero from "@/components/PageHero";
 import PrayerFlags from "@/components/PrayerFlags";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "About Us | TTT Tshering Tours and Treks",
   description:
     "Licensed Bhutanese tour operator based in Thimphu, Bhutan. Established in 2005 with 20+ years crafting authentic Himalayan travel experiences.",
-};
+  path: "/about",
+});
 
 const values = [
   {
