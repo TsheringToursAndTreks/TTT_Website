@@ -34,10 +34,10 @@ const entryCards = [
     content: (
       <>
         <p className="text-gray-600 font-sans text-sm leading-relaxed mb-3">
-          Tourist visas are processed online through a licensed Bhutanese tour
-          operator, and that&apos;s us. Once your travel dates are confirmed, TTT
-          Tshering Tours &amp; Treks handles all formalities, including your
-          visa clearance, which must be approved before departure. A one-time,
+          You can apply for a tourist visa online yourself, or leave it to us.
+          Once your travel dates are confirmed, TTT Tshering Tours &amp; Treks
+          handles all formalities, including your visa, which must be approved
+          before departure, and the guide every visitor needs. A one-time,
           non-refundable visa fee of{" "}
           <strong className="text-brand-maroon">$40 USD</strong> applies.
         </p>
@@ -50,8 +50,9 @@ const entryCards = [
           <strong className="text-brand-dark">
             Indian, Bangladeshi &amp; Maldivian nationals
           </strong>{" "}
-          do not require this visa: Indian nationals travel on a permit, while
-          Bangladesh and Maldives passport holders receive a visa on arrival.
+          follow different rules: Indian nationals travel on a permit, while
+          Bangladesh and Maldives passport holders can get their visa online
+          before travelling or on arrival.
         </p>
       </>
     ),
@@ -101,7 +102,7 @@ const entryCards = [
           <strong className="text-brand-maroon">
             $100 USD per person per night
           </strong>
-          , a rate guaranteed through August 31, 2027. Children aged 6–12 pay
+          , a rate confirmed until December 31, 2029. Children aged 6–11 pay
           50%, children under 6 are exempt, and Indian nationals pay a reduced
           rate of Nu/INR 1,200 per night. The fee supports Bhutan&apos;s
           healthcare, education, and environmental programmes.
@@ -121,7 +122,7 @@ const entryCards = [
     content: (
       <ul className="space-y-2.5 text-sm font-sans text-gray-600">
         {[
-          "Bhutan has no tobacco sales: it is illegal to buy or sell tobacco products anywhere in the country.",
+          "Tobacco is sold only to adults aged 18 and over, and smoking is allowed only in designated areas.",
           "Dress modestly when visiting dzongs and temples; traditional dress (gho/kira) is required in official buildings.",
           "The Bhutanese currency is the Ngultrum (BTN), pegged 1:1 to the Indian Rupee.",
           "Most ATMs are in Thimphu and Paro, so carry sufficient cash for rural areas.",
@@ -182,8 +183,8 @@ export default function TravelInformationPage() {
           <FadeUp>
             <p className="flex items-center justify-center gap-3 mt-10 font-mono text-[10px] uppercase tracking-[0.2em] text-gray-500 text-center">
               <span className="text-brand-orange">✦</span>
-              Verified against the Ministry of Foreign Affairs of Bhutan ·
-              September 2026
+              Visa and fee details checked against the Department of Tourism ·
+              December 2026
               <span className="text-brand-orange">✦</span>
             </p>
           </FadeUp>

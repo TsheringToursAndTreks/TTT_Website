@@ -42,7 +42,7 @@ const regions = [
         alt: "Punakha Dzong at the confluence of the Mo Chu and Pho Chu rivers",
         description:
           "The former winter capital of Bhutan, Punakha is dominated by its magnificent dzong, built at the confluence of the Mo Chu and Pho Chu rivers. Warmer and lower than Thimphu, the Punakha valley produces Bhutan's famous red rice. The annual Punakha Tshechu includes the re-enactment of a great 17th-century battle.",
-        highlights: ["Punakha Dzong (1637)", "Suspension bridge (180m, longest in Bhutan)", "Chimi Lhakhang fertility temple", "Punakha Tshechu festival", "Red rice farming valleys"],
+        highlights: ["Punakha Dzong (1637)", "Punakha suspension bridge, one of Bhutan's longest", "Chimi Lhakhang fertility temple", "Punakha Tshechu festival", "Red rice farming valleys"],
       },
       {
         name: "Haa",
@@ -58,8 +58,8 @@ const regions = [
           "/img/gangtey-goemba.jpg",
         alt: "Gangtey Goemba monastery above the Phobjikha valley",
         description:
-          "A strategic district commanding the pass between western and central Bhutan. The dzong, destroyed by fire in 2012 and currently being rebuilt, once dominated a rocky ridge above the Puna Tsang Chu. The surrounding farmland produces rice and maize, and traditional Rinchengang village is one of Bhutan's most photographed hamlets.",
-        highlights: ["Wangdue Phodrang Dzong (rebuilding)", "Rinchengang village", "Gangtey valley nearby (black-necked cranes)", "Traditional agricultural landscape", "Gateway to central Bhutan"],
+          "A strategic district commanding the pass between western and central Bhutan. The dzong, destroyed by fire in 2012, was rebuilt and consecrated in November 2022, and once again dominates its rocky ridge above the Puna Tsang Chu. The surrounding farmland produces rice and maize, and traditional Rinchengang village is one of Bhutan's most photographed hamlets.",
+        highlights: ["Wangdue Phodrang Dzong (rebuilt 2022)", "Rinchengang village", "Gangtey valley nearby (black-necked cranes)", "Traditional agricultural landscape", "Gateway to central Bhutan"],
       },
       {
         name: "Gasa",

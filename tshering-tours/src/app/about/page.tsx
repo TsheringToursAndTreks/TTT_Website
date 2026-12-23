@@ -48,7 +48,7 @@ const team = [
   {
     initials: "ལམ",
     name: "Our Cultural Guides",
-    role: "Licensed by the Tourism Council",
+    role: "Licensed by the Department of Tourism",
     bio: "Every cultural journey is accompanied by a licensed Bhutanese guide, a storyteller who brings the kingdom's history, Buddhist art, festivals, and living traditions vividly to life in fluent English.",
   },
 ];
@@ -327,7 +327,7 @@ export default function AboutPage() {
             </h2>
             <ul className="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-300 space-y-2.5 mb-8">
               {[
-                "Tourism Council of Bhutan",
+                "Department of Tourism, Bhutan",
                 "Association of Bhutan Tour Operators (ABTO)",
               ].map((cert) => (
                 <li key={cert} className="flex items-center gap-3">

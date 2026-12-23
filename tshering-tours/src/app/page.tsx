@@ -253,7 +253,7 @@ export default function HomePage() {
                 </p>
                 <ul className="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-600 space-y-2 mb-10">
                   {[
-                    "Licensed · Tourism Council of Bhutan",
+                    "Licensed · Department of Tourism, Bhutan",
                     "Member · Assoc. of Bhutan Tour Operators",
                     "Established 2005 · Thimphu",
                   ].map((line) => (

@@ -85,8 +85,8 @@ export default function HeroSection() {
               transition={{ duration: 0.7, delay: 0.8 }}
               className="font-mono text-[10px] uppercase tracking-[0.2em] text-gray-500"
             >
-              Est. 2005 · Thimphu, Bhutan · Licensed by the Tourism Council of
-              Bhutan
+              Est. 2005 · Thimphu, Bhutan · Licensed by the Department of
+              Tourism
             </motion.p>
           </div>
 

@@ -68,7 +68,7 @@ const sections = [
     image: "/img/forest-pond.jpg",
     alt: "A still pond in the middle of a pristine Bhutanese forest",
     content:
-      "Bhutan is the world's only carbon-negative country: it absorbs more carbon dioxide than it produces. With over 70% forest cover, numerous protected areas covering more than half the country, and a constitutional environmental mandate, Bhutan is a global leader in conservation. The country is home to snow leopards, Bengal tigers, red pandas, one-horned rhinoceroses, golden langurs, and over 600 species of birds.",
+      "Bhutan was the world's first carbon-negative country: it absorbs more carbon dioxide than it produces. With over 70% forest cover, numerous protected areas covering more than half the country, and a constitutional environmental mandate, Bhutan is a global leader in conservation. The country is home to snow leopards, Bengal tigers, red pandas, one-horned rhinoceroses, golden langurs, and over 600 species of birds.",
   },
 ];
 

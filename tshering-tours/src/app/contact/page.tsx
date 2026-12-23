@@ -171,7 +171,7 @@ export default function ContactPage() {
             </p>
             <div className="inline-flex items-center gap-2 bg-white border border-brand-dark/15 px-6 py-3 text-sm text-gray-600 font-sans shadow-sm">
               <span className="text-brand-orange font-bold">✓</span>
-              Tourism Council of Bhutan
+              Department of Tourism, Bhutan
               <span className="text-gray-300 mx-1">·</span>
               <span className="text-brand-orange font-bold">✓</span>
               ABTO Member
